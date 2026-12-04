@@ -1,1 +1,1 @@
-Part 2: Data collection, cleaning, and EDA
+Part 2: Data collection, cleaning, and exploratory data analysis
