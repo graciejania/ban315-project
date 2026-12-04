@@ -1,1 +1,1 @@
-Part 4: Final paper and presentation
+Part 4: Final model, research paper, and presentation
