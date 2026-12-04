@@ -1,1 +1,1 @@
-Part 3: Model and draft paper
+Part 3: Model and research paper draft
