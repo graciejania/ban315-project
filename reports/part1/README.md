@@ -1,1 +1,1 @@
-Part 1: Proposal and design outline'
+Part 1: Proposal and design outline
