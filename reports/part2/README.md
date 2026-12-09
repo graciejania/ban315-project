@@ -1,6 +1,6 @@
 # Part 2: Data Collection, Cleaning, and Exploratory Data Analysis
 
-This folder contains our Part 2 report and the figures from our exploratory data analysis. The code that produced these figures is in `code/Part2_EDA.ipynb`.
+This folder contains our Part 2 report (**BAN-315-A_Project_Part_2.pdf**) and the figures from our exploratory data analysis. The code that produced these figures is in `code/Part2_EDA.ipynb`.
 
 ## Data Quality
 - 11,055 websites, 30 features, and 1 label (`Result`)
