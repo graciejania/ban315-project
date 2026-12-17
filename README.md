@@ -8,8 +8,8 @@ Phishing websites imitate legitimate sites to trick users into revealing passwor
 
 | Member | Role |
 |---|---|
-| Gracie Jania | [Data collection & cleaning, EDA, report writing] |
-| Kendra Andre | [Modeling & evaluation, code documentation, presentation] |
+| Gracie Jania | [Data collection & cleaning, EDA, report writing, presentation] |
+| Kendra Andre | [Modeling & evaluation, code documentation, report writing, presentation] |
 
 ## Repository Structure
 - `reports/` – Project deliverables for Parts 1–4
