@@ -5,7 +5,7 @@
 ## Phishing
 Phishing websites are fake sites made to look like real ones, like a bank or email login page. People usually end up on them by clicking a link in an email or text, and then they enter their password or financial information without realizing the site is fake.
 
-Phishing was the most reported internet crime in the U.S. in 2025, with 191,561 complaints to the FBI ([FBI 2025 Internet Crime Report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf)). Blacklists of known phishing sites can't keep up with how quickly new ones are made, so we wanted to see if a model could predict phishing based on what a website looks like.
+Phishing was the most reported internet crime in the U.S. in 2025 ([FBI 2025 Internet Crime Report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf)). Blacklists of known phishing sites can't keep up with how quickly new sites are created, so we wanted to see if a model could predict phishing based on what a website looks like.
 
 ## Terms
 - SSL certificate: what lets a website use a secure HTTPS connection. Legitimate sites usually have a trusted one.
