@@ -11,6 +11,9 @@ Phishing websites pretend to be legitimate sites to trick users into revealing p
 - [Final Report](BAN-315-A_Final_Report.pdf)
 - [Final Presentation](BAN-315-A_Final_Presentation.pdf)
 - Code and instructions to reproduce our results: [`code/`](code/)
+- [Background](background.md)
+- [Methods](methods.md)
+- [Results](results.md)
 
 ## Team
 **Team name:** Phish and Chips
