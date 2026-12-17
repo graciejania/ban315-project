@@ -8,8 +8,8 @@ Phishing websites pretend to be legitimate sites to trick users into revealing p
 | Random Forest | 0.940 | 0.957 | 0.925 | 0.941 |
 
 ### Final Deliverables
-- [Final Report](BAN-315-A%20Final%20Report.pdf)
-- [Final Presentation](BAN-315-A%20Final%20Presentation.pdf)
+- [Final Report](BAN-315-A_Final_Report.pdf)
+- [Final Presentation](BAN-315-A_Final_Presentation.pdf)
 - Code and instructions to reproduce our results: [`code/`](code/)
 
 ## Team
