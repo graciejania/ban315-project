@@ -6,5 +6,5 @@ Phishing websites imitate legitimate sites to trick users into revealing passwor
 
 | Member | Role |
 |---|---|
-| Gracie Jania | Data loading and cleaning, EDA charts, modeling code, results, code documentation, demo, presentation slides |
-| Kendra Andre | Project assessment and schedule, EDA write-up and feature selection, research paper, discussion and conclusion, presentation slides |
+| Gracie Jania | Data loading and EDA charts; modelling code; results, demo, and code README |
+| Kendra Andre | Project description, assessment, and schedule; EDA write-up and feature selection; paper introduction and methods; discussion, conclusion, ethics, and slides |
