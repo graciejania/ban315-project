@@ -1,6 +1,6 @@
 # Part 1: Proposal and Design Outline
 
-This folder contains our Part 1 proposal: **BAN-315-A_Project_Part_1.pdf**.
+This folder contains our Part 1 proposal: **BAN-315-A Project Part 1.pdf**.
 
 The proposal includes:
 - **Project description:** the phishing problem, our dataset (UCI Phishing Websites, 11,055 sites, 30 features), and our planned approach
