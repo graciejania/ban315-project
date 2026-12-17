@@ -1,6 +1,6 @@
 # Part 4: Final Model, Research Paper, and Presentation
 
-This folder summarizes our final project deliverables. As required, the final report and presentation slides are stored in the top folder of the repository.
+This folder contains our final research paper, [BAN-315-A Project Part 4.pdf](BAN-315-A%20Project%20Part%204.pdf). As required, copies of the final report and presentation slides are also stored in the top folder of the repository.
 
 ## Final Deliverables
 | Deliverable | Location |
