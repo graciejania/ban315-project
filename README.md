@@ -19,3 +19,10 @@ Phishing websites pretend to be legitimate sites to trick users into revealing p
 |---|---|
 | Gracie Jania | Data loading and EDA charts; modelling code; results, demo, and code README |
 | Kendra Andre | Project description, assessment, and schedule; EDA write-up and feature selection; paper introduction and methods; discussion, conclusion, ethics, and slides |
+
+## Repository Structure
+- `reports/` – Reports, figures, and summaries for Parts 1–4
+- `data/` – Dataset files and feature descriptions
+- `code/` – Project notebooks and instructions to run them
+- `BAN-315-A_Final_Report.pdf` – Final research paper
+- `BAN-315-A_Final_Presentation.pdf` – Final presentation slides
