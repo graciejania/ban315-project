@@ -1,6 +1,6 @@
 # Part 3: Model and Research Paper Draft
 
-This folder contains our Part 3 model results and research paper draft. The code that produced these results is in `code/Part3_Model.ipynb`.
+This folder contains our Part 3 research paper draft, [BAN-315-A Project Part 3.pdf](BAN-315-A%20Project%20Part%203.pdf), along with our model results and figures. The code that produced these results is in `code/Part3_Model.ipynb`.
 
 ## Modeling Approach
 - Removed 5,206 duplicate rows, leaving 5,849 unique websites
